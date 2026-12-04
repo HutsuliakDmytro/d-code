@@ -341,3 +341,11 @@ above), which is why phone access is implemented here rather than delegated to i
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Git hooks
+
+One-time setup after cloning, so the repo's commit hooks run:
+
+```sh
+git config core.hooksPath .githooks
+```
