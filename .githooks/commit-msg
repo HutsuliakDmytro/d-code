@@ -1,0 +1,4 @@
+#!/bin/sh
+tmp="$(mktemp)"
+grep -viE '^[[:space:]]*(co-authored-by:[[:space:]]*claude|claude-session:|.*generated with \[claude code\])' "$1" > "$tmp" || true
+mv "$tmp" "$1"
